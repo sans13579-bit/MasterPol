@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="b8859a015b33471f8af0cae145c6cfb9" Name="Diagram1">
+        <EntityTypeShape EntityType="MasterPol_SimpleModel.Materials" Width="1.5" PointX="3.75" PointY="7.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="MasterPol_SimpleModel.Orders" Width="1.5" PointX="3" PointY="2.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="MasterPol_SimpleModel.Partners" Width="1.5" PointX="0.75" PointY="7.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="MasterPol_SimpleModel.ProductComposition" Width="1.5" PointX="6" PointY="2.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="MasterPol_SimpleModel.Products" Width="1.5" PointX="0.75" PointY="2.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="MasterPol_SimpleModel.Suppliers" Width="1.5" PointX="6" PointY="7.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="MasterPol_SimpleModel.Users" Width="1.5" PointX="8.75" PointY="3.75" IsExpanded="true" />
+        <AssociationConnector Association="MasterPol_SimpleModel.FK__ProductCo__Mater__46E78A0C" ManuallyRouted="false" />
+        <AssociationConnector Association="MasterPol_SimpleModel.FK__Suppliers__Mater__4AB81AF0" ManuallyRouted="false" />
+        <AssociationConnector Association="MasterPol_SimpleModel.FK__Orders__PartnerI__3F466844" ManuallyRouted="false" />
+        <AssociationConnector Association="MasterPol_SimpleModel.FK__Orders__ProductI__403A8C7D" ManuallyRouted="false" />
+        <AssociationConnector Association="MasterPol_SimpleModel.FK__ProductCo__Produ__45F365D3" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

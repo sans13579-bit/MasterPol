@@ -1,0 +1,52 @@
+﻿<Window x:Class="MasterPol.PartnerEditWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Редактирование партнёра - Мастер Пол" 
+        Width="450" Height="532"
+        WindowStartupLocation="CenterOwner"
+        Icon="Resources/Мастер пол.ico"
+        ResizeMode="NoResize">
+
+    <Grid Background="#FFFFFF" Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" Text="Данные партнёра" FontSize="16" FontWeight="Bold" FontFamily="Segoe UI" Margin="0,0,0,20"/>
+
+        <TextBlock Grid.Row="1" Text="Наименование" FontFamily="Segoe UI" Margin="0,0,0,5"/>
+        <TextBox x:Name="txtPartnerName" Grid.Row="2" Height="35" Padding="8,5" Margin="0,0,0,15" FontFamily="Segoe UI" FontSize="14"/>
+
+        <TextBlock Grid.Row="3" Text="ФИО директора" FontFamily="Segoe UI" Margin="0,0,0,5"/>
+        <TextBox x:Name="txtDirectorName" Grid.Row="4" Height="35" Padding="8,5" Margin="0,0,0,15" FontFamily="Segoe UI" FontSize="14"/>
+
+        <TextBlock Grid.Row="5" Text="Телефон" FontFamily="Segoe UI" Margin="0,0,0,5"/>
+        <TextBox x:Name="txtPhone" Grid.Row="6" Height="35" Padding="8,5" Margin="0,0,0,15" FontFamily="Segoe UI" FontSize="14"/>
+
+        <TextBlock Grid.Row="7" Text="Email" FontFamily="Segoe UI" Margin="0,0,0,5"/>
+        <TextBox x:Name="txtEmail" Grid.Row="8" Height="35" Padding="8,5" Margin="0,0,0,15" FontFamily="Segoe UI" FontSize="14"/>
+
+        <TextBlock Grid.Row="9" Text="Рейтинг (1-10)" FontFamily="Segoe UI" Margin="0,0,0,5"/>
+        <TextBox x:Name="txtRating" Grid.Row="10" Height="35" Padding="8,5" Margin="0,0,0,20" FontFamily="Segoe UI" FontSize="14"/>
+
+        <StackPanel Grid.Row="11" Orientation="Horizontal" HorizontalAlignment="Right">
+            <Button x:Name="btnCancel" Content="Отмена" 
+                    Background="#F4E8D3" BorderBrush="#CCCCCC" BorderThickness="1"
+                    Width="80" Height="35" Cursor="Hand" Click="BtnCancel_Click"/>
+            <Button x:Name="btnSave" Content="Сохранить" 
+                    Background="#67BA80" Foreground="White" BorderThickness="0"
+                    Width="80" Height="35" Margin="10,0,0,0" Cursor="Hand" Click="BtnSave_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>
